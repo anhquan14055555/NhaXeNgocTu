@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Optimization -->
+    <title>Nhà Xe Ngọc Tú | Xe Ghép Hà Nội - Hà Nam | Gửi Đồ Hỏa Tốc</title>
+    <meta name="description" content="Dịch vụ xe ghép, xe tiện chuyến Hà Nội đi Hà Nam (Phủ Lý, Lý Nhân, Bình Lục...). Nhận gửi hàng hóa hỏa tốc. Xe 4-7 chỗ đời mới, đón trả tận nhà.">
+    <meta name="keywords" content="xe hà nội phủ lý, xe ghép hà nam, gửi đồ hà nam, xe tiện chuyến hà nam, nhà xe ngọc tú">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Nhà Xe Ngọc Tú - Xe Ghép Hà Nội Hà Nam Uy Tín">
+    <meta property="og:description" content="Đón trả tận nhà. Giá chỉ từ 200k. Gọi ngay 0927.442.229">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome (Icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* --- RESET & GLOBAL STYLES --- */
+        :root {
+            --primary: #0061f2;     /* Xanh dương tin cậy */
+            --primary-dark: #004ab8;
+            --secondary: #f50057;   /* Đỏ nổi bật cho nút gọi */
+            --accent: #ff9800;      /* Cam cho du lịch/lưu ý */
+            --text: #364152;
+            --text-light: #69707a;
+            --bg-light: #f8f9fa;
+            --white: #ffffff;
+            --shadow: 0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -1px rgba(0,0,0,0.06);
+            --shadow-hover: 0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -2px rgba(0,0,0,0.05);
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Roboto', sans-serif; color: var(--text); line-height: 1.5; background-color: #fff; overflow-x: hidden; font-size: 16px; }
+        a { text-decoration: none; color: inherit; transition: 0.3s; }
+        ul { list-style: none; }
+        img { max-width: 100%; display: block; }
+        
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 15px; }
+        .section { padding: 60px 0; }
+        .bg-light { background-color: var(--bg-light); }
+        
+        /* Typography */
+        h1, h2, h3, h4 { font-weight: 700; line-height: 1.2; margin-bottom: 1rem; color: #1e293b; }
+        .section-title { 
+            text-align: center; 
+            font-size: clamp(1.8rem, 5vw, 2.5rem);
+            margin-bottom: 10px; 
+            text-transform: uppercase; 
+            color: var(--primary); 
+        }
+        .section-subtitle { text-align: center; color: var(--text-light); margin-bottom: 40px; font-size: 1.1rem; max-width: 700px; margin-left: auto; margin-right: auto; line-height: 1.6; }
+        .text-accent { color: var(--accent); }
+        .text-primary { color: var(--primary); }
+
+        /* --- HEADER & NAVIGATION --- */
+        .header-top { background: #1e293b; color: #fff; padding: 8px 0; font-size: 13px; }
+        .header-top .container { display: flex; justify-content: space-between; align-items: center; }
+        
+        .navbar { background: var(--white); box-shadow: var(--shadow); position: sticky; top: 0; z-index: 1000; height: 70px; display: flex; align-items: center; }
+        .navbar .container { display: flex; justify-content: space-between; align-items: center; width: 100%; }
+        
+        .logo { font-size: 20px; font-weight: 900; color: var(--primary); display: flex; align-items: center; gap: 8px; text-transform: uppercase; }
+        .logo i { font-size: 26px; }
+        
+        .nav-links { display: flex; gap: 25px; align-items: center; }
+        .nav-links a { font-weight: 500; font-size: 16px; color: var(--text); }
+        .nav-links a:hover { color: var(--primary); }
+        
+        .btn-call-nav { background: var(--secondary); color: white !important; padding: 8px 20px; border-radius: 50px; font-weight: bold; box-shadow: 0 4px 10px rgba(245, 0, 87, 0.3); font-size: 14px; }
+        .btn-call-nav:hover { background: #d9004c; transform: translateY(-2px); }
+
+        /* Mobile Menu Button */
+        .menu-toggle { display: none; font-size: 26px; cursor: pointer; color: var(--text); padding: 5px; }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?q=80&w=1600&auto=format&fit=crop');
+            background-size: cover; background-position: center;
+            height: 90vh; 
+            min-height: 550px;
+            display: flex; align-items: center; justify-content: center;
+            text-align: center; color: white;
+            padding-top: 70px;
+        }
+        .hero-content { width: 100%; }
+        .hero-content h1 { 
+            font-size: clamp(1.8rem, 6vw, 4.8rem); 
+            margin-bottom: 20px; 
+            text-shadow: 3px 3px 8px rgba(0,0,0,0.9);
+            color: #ffffff;
+            line-height: 1.2;
+            padding: 0 10px;
+        }
+        .hero-content p { 
+            font-size: clamp(1rem, 3vw, 1.6rem);
+            margin-bottom: 35px; 
+            font-weight: 400; 
+            color: #f0f0f0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+            padding: 0 10px;
+        }
+        
+        .btn-lg { padding: 12px 30px; font-size: 16px; border-radius: 50px; font-weight: bold; display: inline-block; margin: 0 8px; transition: 0.3s; cursor: pointer; border: none; text-transform: uppercase; }
+        .btn-primary { background: var(--primary); color: white; border: 2px solid var(--primary); }
+        .btn-primary:hover { background: var(--primary-dark); border-color: var(--primary-dark); }
+        .btn-outline { background: transparent; color: white; border: 2px solid white; }
+        .btn-outline:hover { background: white; color: var(--text); }
+
+        /* --- MARQUEE (News Ticker) --- */
+        .ticker-wrap { background: var(--secondary); color: white; overflow: hidden; white-space: nowrap; padding: 12px 0; font-weight: 500; font-size: 14px; }
+        .ticker { display: inline-block; padding-left: 100%; animation: ticker 25s linear infinite; }
+        @keyframes ticker { 0% { transform: translate3d(0, 0, 0); } 100% { transform: translate3d(-100%, 0, 0); } }
+
+        /* --- SERVICES / ROUTES --- */
+        .service-card { background: white; padding: 25px; border-radius: 12px; box-shadow: var(--shadow); transition: 0.3s; height: 100%; border-top: 4px solid var(--primary); display: flex; flex-direction: column; }
+        .service-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-hover); }
+        .service-icon { font-size: 35px; color: var(--primary); margin-bottom: 15px; }
+        .service-card h3 { font-size: 1.3rem; margin-bottom: 15px; }
+        .service-list { flex-grow: 1; }
+        .service-list li { margin-bottom: 8px; padding-left: 20px; position: relative; font-size: 0.95rem; }
+        .service-list li::before { content: "✓"; color: var(--secondary); position: absolute; left: 0; font-weight: bold; }
+        .price-tag { display: block; margin-top: 15px; font-size: 1.2rem; font-weight: 700; color: var(--secondary); text-align: right; }
+
+        .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px; }
+
+        /* --- WHY CHOOSE US --- */
+        .feature-box { text-align: center; padding: 20px; }
+        .feature-box i { font-size: 45px; color: var(--accent); margin-bottom: 15px; }
+        .feature-box h3 { font-size: 1.2rem; margin-bottom: 10px; }
+        .feature-box p { font-size: 0.95rem; color: var(--text-light); }
+
+        /* --- PRICING TABLE --- */
+        .pricing-table { width: 100%; border-collapse: collapse; background: white; border-radius: 10px; overflow: hidden; box-shadow: var(--shadow); font-size: 0.95rem; }
+        .pricing-table th { background: var(--primary); color: white; padding: 12px 15px; text-align: left; white-space: nowrap; }
+        .pricing-table td { padding: 12px 15px; border-bottom: 1px solid #eee; }
+        .pricing-table tr:last-child td { border-bottom: none; }
+        .pricing-table tr:hover { background-color: #f1f5f9; }
+        .pricing-table th, .pricing-table td { font-size: clamp(0.8rem, 2.5vw, 1rem); padding: 12px 10px; }
+
+        /* --- SPECIAL OFFER / AMENITIES --- */
+        .special-offer-box { background: white; padding: 30px; border-radius: 15px; box-shadow: var(--shadow); text-align: center; border: 2px dashed var(--secondary); }
+        .offer-item { background: #fdf2f2; padding: 15px; border-radius: 10px; height: 100%; }
+        .offer-header { display: flex; align-items: center; margin-bottom: 8px; }
+        .offer-header i { font-size: 20px; margin-right: 10px; }
+        .offer-header strong { font-size: 1.05rem; }
+        .offer-desc { margin: 0; font-size: 0.95rem; line-height: 1.4; text-align: left; }
+
+        /* --- CONTACT & FOOTER --- */
+        .footer { background: #1e293b; color: #cbd5e1; padding: 50px 0 20px; font-size: 0.95rem; }
+        .footer h3 { color: white; margin-bottom: 15px; font-size: 1.2rem; }
+        .footer ul li { margin-bottom: 8px; }
+        .footer a:hover { color: var(--secondary); }
+        .footer-bottom { border-top: 1px solid #334155; margin-top: 30px; padding-top: 20px; text-align: center; font-size: 13px; }
+        
+        /* --- FLOATING BUTTONS --- */
+        .floating-buttons { position: fixed; bottom: 20px; left: 15px; z-index: 9999; display: flex; flex-direction: column; gap: 12px; }
+        .float-btn { width: 55px; height: 55px; border-radius: 50%; display: flex; align-items: center; justify-content: center; position: relative; box-shadow: 0 4px 10px rgba(0,0,0,0.3); animation: float 3s ease-in-out infinite; }
+        .float-btn img { width: 30px; height: 30px; }
+        .btn-zalo { background: #0068ff; }
+        .btn-phone { background: #e60808; }
+        
+        @keyframes pulse-ring { 0% { transform: scale(1); opacity: 0.7; } 100% { transform: scale(1.6); opacity: 0; } }
+        @keyframes float { 0% { transform: translateY(0px); } 50% { transform: translateY(-10px); } 100% { transform: translateY(0px); } }
+
+        /* =========================================
+           MOBILE OPTIMIZATION
+           ========================================= */
+        @media (max-width: 992px) {
+            .grid-3 { grid-template-columns: repeat(2, 1fr); }
+            .nav-links { display: none; } 
+            .menu-toggle { display: block; } 
+            
+            .nav-links.active { display: flex; flex-direction: column; position: absolute; top: 70px; left: 0; width: 100%; background: white; padding: 20px; box-shadow: 0 10px 10px rgba(0,0,0,0.1); border-top: 1px solid #eee; gap: 15px; }
+            .nav-links.active .btn-call-nav { width: 100%; text-align: center; }
+        }
+
+        @media (max-width: 576px) {
+            .grid-3 { grid-template-columns: 1fr; gap: 20px; }
+            .section { padding: 40px 0; }
+            
+            .section-title { 
+                white-space: nowrap; 
+                overflow: hidden; 
+                text-overflow: ellipsis; 
+            }
+            .section-subtitle { font-size: 1rem; margin-bottom: 30px; }
+            
+            /* Sửa dòng đầu tiên (Header Top) cho Mobile */
+            .header-top { font-size: 10px; padding: 5px 0; } /* Font chữ cực nhỏ để vừa hàng */
+            .header-top .container { gap: 5px; } /* Giảm khoảng cách giữa 2 cụm chữ */
+            
+            .hero { height: auto; min-height: 100vh; padding: 100px 0 50px 0; }
+            
+            /* Cỡ chữ tiêu đề mobile */
+            .hero-content h1 { font-size: 1.25rem; line-height: 1.4; margin-bottom: 15px; } 
+            .hero-content p { font-size: 1.1rem; padding: 0 5px; margin-bottom: 30px; }
+            
+            .btn-lg { display: block; width: 100%; margin: 10px 0; font-size: 15px; }
+            
+            .service-card { padding: 20px; }
+            
+            .special-offer-box { padding: 20px 15px; } 
+            .offer-item { margin-bottom: 10px; text-align: left; }
+            
+            .footer { text-align: left; }
+            .footer .grid-3 { gap: 30px; }
+        }
+    </style>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TaxiService",
+  "name": "Nhà Xe Ngọc Tú",
+  "image": "link-anh-xe.jpg",
+  "@id": "https://nhaxengoctu.com",
+  "url": "https://nhaxengoctu.com",
+  "telephone": "+84927442229",
+  "priceRange": "200.000 VNĐ - 500.000 VNĐ",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "50 đường đôi Tân Khai",
+    "addressLocality": "Hà Nội",
+    "postalCode": "100000",
+    "addressCountry": "VN"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 21.028511,
+    "longitude": 105.804817
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "opens": "00:00",
+    "closes": "23:59"
+  }
+}
+</script>
+</head>
+<body>
+
+    <!-- Header Top Info -->
+    <div class="header-top">
+        <div class="container">
+            <span><i class="fas fa-clock"></i> Hoạt động: 24/7 tất cả các ngày</span>
+            <span><i class="fas fa-envelope"></i> nhaxengoctu@gmail.com</span>
+        </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">
+                <i class="fas fa-car-side"></i> NHÀ XE NGỌC TÚ
+            </a>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links" id="nav-list">
+                <li><a href="#trang-chu">Trang Chủ</a></li>
+                <li><a href="#dich-vu">Dịch Vụ</a></li>
+                <li><a href="#tien-ich">Tiện Ích</a></li>
+                <li><a href="#bang-gia">Giá Vé</a></li>
+                <li><a href="tel:0927442229" class="btn-call-nav"><i class="fas fa-phone-alt"></i> 0927.442.229</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Marquee (Chữ chạy) -->
+    <div class="ticker-wrap">
+        <div class="ticker">
+            🔥 TIN MỚI: Xe ghép Hà Nội - Hà Nam giá chỉ từ 200k/người. Nhận gửi đồ hỏa tốc về trong ngày. Xe 4-7 chỗ đời mới, sạch sẽ, đón trả tận nhà. Gọi ngay 0927.442.229!
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="trang-chu" class="hero">
+        <div class="container hero-content">
+            <h1>XE GHÉP HÀ NỘI - HÀ NAM<br>NHẬN GỬI ĐỒ HỎA TỐC</h1>
+            <p>Dịch vụ xe sang giá rẻ, đưa đón tận nhà. An toàn - Tiết kiệm - Đúng giờ.</p>
+            <div>
+                <a href="tel:0927442229" class="btn-lg btn-primary"><i class="fas fa-phone-volume"></i> GỌI ĐẶT XE NGAY</a>
+                <a href="#bang-gia" class="btn-lg btn-outline">XEM BẢNG GIÁ</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="dich-vu" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Dịch Vụ Chính</h2>
+            <p class="section-subtitle">Chuyên tuyến Hà Nội - Hà Nam và vận chuyển hàng hóa nhanh gọn.</p>
+            
+            <div class="grid-3">
+                <!-- Card 1 -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-car-side"></i></div>
+                    <h3>Xe Ghép Hà Nam</h3>
+                    <ul class="service-list">
+                        <li>Hà Nội ⇄ Phủ Lý, Đồng Văn</li>
+                        <li>Hà Nội ⇄ Lý Nhân, Bình Lục</li>
+                        <li>Hà Nội ⇄ Kim Bảng, Thanh Liêm</li>
+                        <li>Xe chạy liên tục trong ngày</li>
+                    </ul>
+                    <span class="price-tag">Từ 200.000đ</span>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-box-open"></i></div>
+                    <h3>Gửi Đồ Hỏa Tốc</h3>
+                    <ul class="service-list">
+                        <li>Gửi hàng Hà Nội ⇄ Hà Nam</li>
+                        <li>Nhận hàng ngay trong ngày</li>
+                        <li>Giao nhận tận nơi theo yêu cầu</li>
+                        <li>Đảm bảo hàng hóa nguyên vẹn</li>
+                    </ul>
+                    <span class="price-tag">Từ 100.000đ</span>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-user-check"></i></div>
+                    <h3>Bao Xe Trọn Gói</h3>
+                    <ul class="service-list">
+                        <li>Bao xe đi công tác, về quê</li>
+                        <li>Xe riêng 4 chỗ, 7 chỗ đời mới</li>
+                        <li>Không ghép khách, đi thẳng</li>
+                        <li>Giờ giấc linh hoạt theo khách</li>
+                    </ul>
+                    <span class="price-tag">Gọi báo giá</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="section">
+        <div class="container">
+            <div class="grid-3">
+                <div class="feature-box">
+                    <i class="fas fa-car"></i>
+                    <h3>Xe Đời Mới 4-7 Chỗ</h3>
+                    <p>Sử dụng các dòng xe thông dụng. Xe luôn sạch sẽ, thơm tho.</p>
+                </div>
+                <div class="feature-box">
+                    <i class="fas fa-user-shield"></i>
+                    <h3>Lái Xe An Toàn</h3>
+                    <p>Tài xế nhiều năm kinh nghiệm, lịch sự, thông thạo đường xá.</p>
+                </div>
+                <div class="feature-box">
+                    <i class="fas fa-money-bill-wave"></i>
+                    <h3>Giá Cả Hợp Lý</h3>
+                    <p>Tiết kiệm chi phí đi lại. Miễn phí cho người khuyết tật.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Table -->
+    <section id="bang-gia" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Bảng Giá Tham Khảo</h2>
+            <div style="overflow-x: auto; margin-bottom: 30px;">
+                <table class="pricing-table">
+                    <thead>
+                        <tr>
+                            <th>Loại Dịch Vụ</th>
+                            <th>Chi Tiết</th>
+                            <th>Mức Giá</th>
+                            <th>Ghi Chú</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Xe ghép Hà Nội - Hà Nam</td>
+                            <td>Đón trả tận nơi</td>
+                            <td><strong>200.000đ - 300.000đ</strong></td>
+                            <td>Tùy điểm đón/trả</td>
+                        </tr>
+                        <tr>
+                            <td>Bao xe Hà Nội - Hà Nam</td>
+                            <td>Xe riêng 4-7 chỗ</td>
+                            <td><strong>Liên hệ</strong></td>
+                            <td>Giá tốt nhất thị trường</td>
+                        </tr>
+                        <tr>
+                            <td>Gửi đồ / Hàng hóa</td>
+                            <td>Hỏa tốc trong ngày</td>
+                            <td><strong>Từ 100.000đ</strong></td>
+                            <td>Tùy kích thước hàng</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p style="text-align: center; margin-top: 20px; font-style: italic;">* Giá trên có thể thay đổi vào dịp Lễ, Tết hoặc giờ cao điểm. Vui lòng liên hệ Hotline để có giá tốt nhất.</p>
+        </div>
+    </section>
+
+    <!-- Amenities -->
+    <section id="tien-ich" class="section">
+        <div class="container">
+            <h2 class="section-title">Tiện Ích & Cam Kết</h2>
+            <div class="special-offer-box">
+                <i class="fas fa-thumbs-up" style="font-size: 40px; color: var(--secondary); margin-bottom: 15px;"></i>
+                <h3 style="color: var(--secondary); font-size: 1.4rem; margin-bottom: 20px;">DỊCH VỤ CHU ĐÁO</h3>
+                <p style="font-size: 1rem; margin-bottom: 25px;">Chúng tôi luôn nỗ lực mang đến trải nghiệm thoải mái nhất cho hành khách.</p>
+                
+                <div class="grid-3" style="text-align: left;">
+                    <div class="offer-item" style="background: #fdf2f2;">
+                        <div class="offer-header">
+                            <i class="fas fa-tint" style="color: var(--primary);"></i>
+                            <strong>Nước Uống Miễn Phí</strong>
+                        </div>
+                        <p class="offer-desc">Luôn có sẵn nước lọc đóng chai và khăn lạnh phục vụ quý khách trên xe.</p>
+                    </div>
+                    <div class="offer-item" style="background: #fff3e0;">
+                        <div class="offer-header">
+                            <i class="fas fa-wifi" style="color: var(--accent);"></i>
+                            <strong>Wifi & Sạc Điện</strong>
+                        </div>
+                        <p class="offer-desc">Xe trang bị Wifi tốc độ cao và cổng sạc điện thoại để bạn yên tâm giải trí.</p>
+                    </div>
+                    <div class="offer-item" style="background: #e8f5e9;">
+                        <div class="offer-header">
+                            <i class="fas fa-clock" style="color: #2e7d32;"></i>
+                            <strong style="color: #d32f2f;">Đón Trả Đúng Giờ</strong>
+                        </div>
+                        <p class="offer-desc">Cam kết đón đúng hẹn, không cao su, không bắt khách dọc đường.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="grid-3">
+                <div>
+                    <h3 class="logo"><i class="fas fa-car-side"></i> NHÀ XE NGỌC TÚ</h3>
+                    <p>Đơn vị cung cấp dịch vụ vận tải hành khách uy <br>tín hàng đầu tuyến Hà Nội - Hà Nam.</p>
+                </div>
+                <div>
+                    <h3>Liên Hệ</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 50 đường đôi Tân Khai (Ngọc Ruby)</li>
+                        <li><i class="fas fa-phone"></i> 0927.442.229</li>
+                        <li><i class="fas fa-envelope"></i> nhaxengoctu@gmail.com</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Dịch Vụ</h3>
+                    <ul>
+                        <li><a href="#">Xe Hà Nội - Phủ Lý</a></li>
+                        <li><a href="#">Xe Hà Nội - Lý Nhân</a></li>
+                        <li><a href="#">Gửi hàng hỏa tốc</a></li>
+                        <li><a href="#">Bao xe gia đình</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2025 Nhà Xe Ngọc Tú. Thiết kế bởi Chuyên Gia QuanQuella - K68 AUTOMATIC INDUSTRY.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Buttons -->
+    <div class="floating-buttons">
+        <a href="https://zalo.me/0927442229" class="float-btn btn-zalo" target="_blank">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/9/91/Icon_of_Zalo.svg" alt="Chat Zalo">
+        </a>
+        <a href="tel:0927442229" class="float-btn btn-phone">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6c/Phone_icon.png" alt="Gọi Ngay" style="filter: invert(1);">
+        </a>
+    </div>
+
+    <!-- JavaScript for Mobile Menu -->
+    <script>
+        const mobileMenu = document.getElementById('mobile-menu');
+        const navList = document.getElementById('nav-list');
+
+        mobileMenu.addEventListener('click', () => {
+            navList.classList.toggle('active');
+        });
+
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navList.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
